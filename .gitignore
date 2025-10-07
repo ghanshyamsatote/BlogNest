@@ -1,0 +1,14 @@
+# ===== FRONTEND (Blogs) =====
+Blogs/node_modules/
+Blogs/.env
+
+# ===== BACKEND =====
+backend/node_modules/
+backend/.env
+
+# ===== Common build / log files =====
+dist/
+build/
+*.log
+.DS_Store
+Thumbs.db

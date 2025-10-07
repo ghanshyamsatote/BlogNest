@@ -1,0 +1,65 @@
+.sidebar {
+  position: sticky;
+  top: 20px;
+}
+
+.author-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 10px auto;
+}
+
+.author-social a {
+  color: #333;
+  font-size: 1.2rem;
+  transition: 0.2s;
+}
+
+.author-social a:hover {
+  color: #0d6efd;
+}
+
+.card {
+  border-radius: 10px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.post-thumbnail {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-right: 12px;
+}
+
+.post-link {
+  color: #333;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.post-link:hover {
+  color: #0d6efd;
+}
+
+.badge:hover {
+  background-color: #0d6efd;
+  color: #fff;
+  cursor: pointer;
+}
+
+.newsletter input {
+  border-radius: 5px;
+}
+
+.newsletter button {
+  border-radius: 5px;
+}
